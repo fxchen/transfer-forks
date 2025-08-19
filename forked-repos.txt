@@ -124,10 +124,7 @@ babyagi
 alfred-emoji
 SmartThingsPublic
 og-equity-compensation
-cihackathon
 smartthings
 bob-body-composition-viz
 vscode-hack
 angularjs-nvd3-directives
-TinyHabits
-CastleQuest
